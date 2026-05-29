@@ -1,0 +1,13 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python/Jupyter if any later
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
